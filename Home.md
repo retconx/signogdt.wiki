@@ -5,4 +5,7 @@ SignoGDT ist eine eigenständig unter Windows lauffähige Software zur Erzeugung
 
 _Assessmentbeispiel-Video mit T2med_:
 
-https://github.com/retconx/signogdt/assets/97043467/22c8b547-949c-4a62-ba76-62f95764b68f
+
+https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-522912b2d4d9
+
+
