@@ -5,7 +5,10 @@ SignoGDT ist eine eigenständig unter Windows lauffähige Software zur Konvertie
 
 _Assessmentbeispiel-Video mit T2med_:
 
-
 https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-522912b2d4d9
+
+_Schematische Funktionsweise_:
+
+![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/2db26013-92c0-45e5-a368-0bb221b4a48c)
 
 
