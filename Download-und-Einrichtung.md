@@ -1,10 +1,10 @@
 # 1. Release-Download:
 ## Windows
-Demnächst verfügbar
+https://github.com/retconx/signogdt/releases/download/v1.0.0/SignoGDT.zip
 ## MacOS
-Demnächst verfügbar
+https://github.com/retconx/signogdt/releases/download/v1.0.0/SignoGDT.app.zip
 ## Linux
-Demnächst verfügbar
+https://github.com/retconx/signogdt/releases/download/v1.0.0/SignoGDT.tar.xz
 
 # 2. zip-Dateien entpacken
 ## Windows
