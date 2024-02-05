@@ -3,7 +3,6 @@
 * Das Textfeld "GDT-ID Gerät" muss die in SignoGDT für den jeweiligen Dokumenttyp angegebene GDT-ID enthalten.
 * Die Bezeichnung des Dokumenttyps muss im Textfeld Parameter eingetragen werden
 
-<br /><br />
 ![t2med1](https://github.com/retconx/signogdt/assets/97043467/babc119d-9681-4da3-8ad3-5f6719efa622)
 
 ![t2med2](https://github.com/retconx/signogdt/assets/97043467/6369864c-02b6-4b25-93ea-f1e8df82338d)
