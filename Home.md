@@ -7,7 +7,7 @@ _Assessmentbeispiel-Video mit T2med_:
 
 https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-522912b2d4d9
 
-<br />_Funktionsweise_:
+<br />_Funktionsweise am Beispiel signoSign/2 (signotec)_:
 
 ![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/486a83d5-f9f7-43f3-837c-d27b7f3ed02b)
 
