@@ -11,3 +11,5 @@ Optional können auch mehr als ein Originaldokument-Pfad angegeben werden, wodur
 
 # 2. Schnittstelle zwischen PVS und Unterschriftenpad
 Wird SignoGDT ein Startargument übergeben (getrennt durch ein Leerzeichen nach der Programmdatei), wird nicht das oben beschriebene Hauptfenster geöffnet, sondern überprüft, ob das Startargument einem der konfigurierten Dokumenttyp-Bezeichnungen entspricht. Falls dem so ist, wird eine der Konfiguration entsprechende SML-Datei erzeugt. Anschließend wird diese wiederum signoSign/2 als Startargument übergeben. Wurde das geladene Dokument auf dem Unterschriftenpad unterzeichnet und im Archivverzeichnis gespeichert, überträgt SignoGDT dieses per GDT an das PVS.
+
+![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/7cc244a0-b8fa-4f87-a633-0cc1b672ec93)
