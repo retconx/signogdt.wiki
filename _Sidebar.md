@@ -19,4 +19,4 @@
 * [Kosten](https://github.com/retconx/signogdt/wiki/Kosten)
 
 * [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/signogdt/wiki/PVS%E2%80%90spezifische-GDT%E2%80%90Einstellungen)
-
+  * [T2med](https://github.com/retconx/signogdt/wiki/T2med)
