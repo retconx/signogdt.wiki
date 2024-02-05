@@ -3,6 +3,12 @@ Die Software signoSign/2 (Hersteller signotec) betreffende Einstellungen
 ## Programmpfad (signosign.exe)
 Hier wird der Pfad zur Datei signosign.exe eingetragen (standardmäßig im Verzeichnis C:\Program Files\signotec\signoSign2).
 
+## Archivverzeichnis
+Hier wird das in signoSign/2 eingestellte Archivverzeichnis eingetragen (muss exakt übereinstimmen).
+
+## Archivierungsname
+Hier wird der in signoSign/2 eingestellte Archivierungsname eingetragen (muss exakt übereinstimmen).
+
 # SignoGDT
 SignoGDT betreffende Einstellungen
 
