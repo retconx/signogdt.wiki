@@ -9,6 +9,7 @@ https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-5229
 
 <br />_Funktionsweise_:
 
-![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/d802e7c0-8d14-4879-9894-18d2918d6abd)
+![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/486a83d5-f9f7-43f3-837c-d27b7f3ed02b)
+
 
 
