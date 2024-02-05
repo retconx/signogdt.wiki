@@ -7,7 +7,7 @@ Hier wird der Pfad zur Datei signosign.exe ausgewählt (standardmäßig im Verze
 Hier wird das in signoSign/2 eingestellte Archivverzeichnis ausgewählt (muss exakt übereinstimmen).
 
 ## Archivierungsname
-Hier wird der in signoSign/2 eingestellte Archivierungsname eingetragen (muss exakt übereinstimmen).
+Hier wird der in signoSign/2 eingestellte Archivierungsname eingetragen (muss exakt übereinstimmen). Die Dateiendung ".pdf" kann weggelassen werden.
 
 # SignoGDT
 SignoGDT betreffende Einstellungen
