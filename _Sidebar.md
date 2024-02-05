@@ -9,3 +9,5 @@
 * [LANR/Lizenzschlüssel](https://github.com/retconx/signogdt/wiki/LANR-Lizenzschl%C3%BCssel)
 
 * [Update](https://github.com/retconx/signogdt/wiki/Update)
+
+* [Deinstallation](https://github.com/retconx/signogdt/wiki/Deinstallation)
