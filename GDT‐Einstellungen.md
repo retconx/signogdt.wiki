@@ -1,8 +1,8 @@
 # GDT-IDs
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Für InrGDT ist die ID INRX_GDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems (PVS) eingetragen werden. Besteht im PVS keine Möglichkeit, eine GDT-ID einzutragen, kann das Textfeld "Praxis-EDV" leer gelassen werden. InrGDT prüft dann beim Empfang der GDT-Datei vom PVS nicht auf Übereinstimmung der ID.
-# Austauschverzeichnisse
-Im- und Exportverzeichnisse für den Austausch der GDT-Dateien
-<br />**Wichtiger Hinweis:** Die Austauschverzeichnisse müssen sich vom Programmverzeichnis unterscheiden und dürfen sich nicht innerhalb des Programmverzeichnisses befinden.
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Hierdurch wird eine Unterscheidung mehrerer Dokumenttypen möglich. Für SignoGDT ist die ID SIGNOxxx voreingestellt, wobei "xxx" für jeden Dokumenttyp automatisch durch eine dreistellige Zahl ersetzt wird. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems (PVS) eingetragen werden.
+# Austauschverzeichnis
+Verzeichnis für den Austausch der GDT-Dateien
+<br />**Wichtiger Hinweis:** Das Austauschverzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden.
 # PVS-Kürzel für Austauschdateien
 Aus vier Zeichen bestehendes Kürzel, das für die Benennung der GDT-Dateien nach dem folgenden Schema verwendet wird: _<Empfängerkürzel><Senderkürzel>.gdt_
 <br />Für InrGDT ist das Kürzel INRX voreingestellt. Das Praxis-EDV-Kürzel muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems eingetragen werden.
