@@ -14,4 +14,5 @@ SignoGDT betreffende Einstellungen
 ## Backup-Verzeichnis
 Zur Absicherung eines eventuellen Verlusts des unterzeichneten Dokuments aufgrund fehlerhafter Archivierung durch signoSign/2 oder fehlerhafter Übertragung ins Praxisverwaltungssystem speichert SignoGDT eine Kopie des Dokuments als Backup in das hier ausgewählte Verzeichnis.
 
+
 ![einstellungenAllgemein](https://github.com/retconx/signogdt/assets/97043467/fa433f47-4675-4e58-8497-0ac92ca9e662)
