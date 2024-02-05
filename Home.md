@@ -9,6 +9,6 @@ https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-5229
 
 _Schematische Funktionsweise_:
 
-![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/2db26013-92c0-45e5-a368-0bb221b4a48c)
+![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/d802e7c0-8d14-4879-9894-18d2918d6abd)
 
 
