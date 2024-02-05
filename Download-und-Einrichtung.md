@@ -20,5 +20,4 @@ tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
-Nach dem erstmaligen Start von InrGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.
-Alternativ können z. B. bei Verwendung von InrGDT an mehreren Arbeitsplätzen die Grundeinstellungen aus einer bereits bestehenden Konfiguration importiert werden (siehe [Einstellungen importieren und exportieren](https://github.com/retconx/signogdt/wiki/Einstellungen-importieren-und-exportieren)).
+Nach dem erstmaligen Start von SignoGDT besteht die Möglichkeit, sämtliche Grundeinstellungen vorzunehmen. Siehe hierzu die folgenden Wiki-Punkte.
