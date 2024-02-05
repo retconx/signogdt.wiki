@@ -11,3 +11,5 @@
 * [Update](https://github.com/retconx/signogdt/wiki/Update)
 
 * [Deinstallation](https://github.com/retconx/signogdt/wiki/Deinstallation)
+
+* [Kosten](https://github.com/retconx/signogdt/wiki/Kosten)
