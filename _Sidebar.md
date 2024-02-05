@@ -13,3 +13,6 @@
 * [Deinstallation](https://github.com/retconx/signogdt/wiki/Deinstallation)
 
 * [Kosten](https://github.com/retconx/signogdt/wiki/Kosten)
+
+* [PVS-spezifische GDT-Einstellungen](https://github.com/retconx/signogdt/wiki/PVS%E2%80%90spezifische-GDT%E2%80%90Einstellungen)
+
