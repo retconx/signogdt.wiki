@@ -11,6 +11,6 @@
 
 ![t2med4](https://github.com/retconx/signogdt/assets/97043467/9a11243c-b45e-496a-b188-a2e48708738a)
 
-**Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu SignoGDT.app, wird als Parameter, gefolgt von der Dokumenttyp-Bezeichnung, eingetragen:
+**Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu SignoGDT.app, wird als Parameter gefolgt von der Dokumenttyp-Bezeichnung eingetragen:
 
 ![Bildschirmfoto 2024-02-05 um 14 27 22](https://github.com/retconx/signogdt/assets/97043467/cdd24549-c11a-44db-8420-41c7e61ae669)
