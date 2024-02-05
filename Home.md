@@ -4,7 +4,7 @@ Eine „papierlose“ Arztpraxis ermöglicht effizientere Arbeitsabläufe, die z
 SignoGDT dient als Schnittstelle zwischen PVS und Unterschriftenpad, womit das manuelle Ausfüllen von Formularfeldern entfällt. Aktuell werden Unterschriftenpads des Herstellers signotec bzw. die zugehörige Software signoSign/2 unterstützt.
 <br />**Hinweis: SignoGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.**
 
-_Assessmentbeispiel-Video mit T2med_:
+_Beispiel-Video mit T2med_:
 
 https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-522912b2d4d9
 
