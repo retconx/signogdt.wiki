@@ -1,4 +1,6 @@
 Über "Externe Aufträge" in der blauen Leiste links, dann "Geräteverwaltung" in der braunen Leiste rechts (Administratorrechte erforderlich) gelangen Sie in die Geräteverwaltung. Legen Sie über "Neu" in der braunen Leiste rechts ein neues Gerät an und konfigurieren Sie dieses wie folgt:
+<br />**Wichtig:**
+<br />
 <br /><br />
 ![t2med1](https://github.com/retconx/signogdt/assets/97043467/babc119d-9681-4da3-8ad3-5f6719efa622)
 
