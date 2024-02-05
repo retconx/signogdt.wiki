@@ -1,4 +1,6 @@
 # signoSign/2
+## Programmpfad (signosign.exe)
+Hier wird der Pfad zur Datei signosign.exe eingetragen (standardmäßig im Verzeichnis C:\Program Files\signotec\signoSign2).
 
 # SignoGDT
 
