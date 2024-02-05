@@ -4,6 +4,8 @@
 
 * [Download und Einrichtung](https://github.com/retconx/signogdt/wiki/Download-und-Einrichtung)
 
+* [Allgemeine Einstellungen](https://github.com/retconx/signogdt/wiki/Allgemeine-Einstellungen)
+
 * [GDT-Einstellungen](https://github.com/retconx/signogdt/wiki/GDT%E2%80%90Einstellungen)
 
 * [LANR/Lizenzschlüssel](https://github.com/retconx/signogdt/wiki/LANR-Lizenzschl%C3%BCssel)
