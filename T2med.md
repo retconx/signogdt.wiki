@@ -3,6 +3,8 @@
 * Das Textfeld "GDT-ID Gerät" im Bereich "Gerät und Messung" muss die in SignoGDT für den jeweiligen Dokumenttyp angegebene GDT-ID enthalten.
 * Die Bezeichnung des Dokumenttyps muss im Textfeld Parameter im Bereich "Geräteanbindung" eingetragen werden
 
+![hautpfensterMitGdtIdGelb](https://github.com/retconx/signogdt/assets/97043467/e9d91d13-36a6-4a94-b381-8004a3c7e069)
+
 ![t2med1](https://github.com/retconx/signogdt/assets/97043467/a3cd71d7-46b3-42b4-99ed-0b4b9ce3f7a0)
 
 ![t2med2](https://github.com/retconx/signogdt/assets/97043467/79ae06d4-e569-4775-872d-a6a51359e182)
