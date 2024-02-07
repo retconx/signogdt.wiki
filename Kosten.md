@@ -7,4 +7,7 @@ Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausfü
 <br /><br />Für 30 Tage kann eine SignoGDT Release-Version kostenlos genutzt werden (30-Tage-Lizenz). 
 <br /><br />Eine unbefristete Lizenz kann für 80 € erworben werden. Bei inflationsgeschützter Bezahlung in Bitcoin, auch via Lightning-Netzwerk, wird ein Rabatt von 10% gewährt.
 <br /><br />Um einen Lizenzschlüssel zu erhalten, senden Sie bitte Ihren Namen, Ihre Anschrift (Rechnungsanschrift), Ihre LANR sowie möglichst auch den Namen des verwendeten Praxisverwaltungssystems per E-Mail an [info@gdttools.de](mailto:info@gdttools.de?subject=Lizenzschl%C3%BCssel%20f%C3%BCr%20SignoGDT). Den unbefristeten Lizenzschlüssel erhalten Sie nach Begleich der Rechnung, die Ihnen per E-Mail zugesendet wird.
+
+**Lizenzvereinbarung (EULA):** Vor der Anforderung eines Lizenzschlüssels lesen Sie bitte die [Endnutzer-Lizenzvereinbarung](https://gdttools.de/Lizenzvereinbarung_SignoGDT.pdf), von deren Zustimmung bei der Nutzung von SignoGDT ausgegangen wird.
+
 <br /><br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
