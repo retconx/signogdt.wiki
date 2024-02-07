@@ -10,4 +10,4 @@ Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausfü
 
 **Lizenzvereinbarung (EULA):** Vor der Anforderung eines Lizenzschlüssels lesen Sie bitte die [Endnutzer-Lizenzvereinbarung](https://gdttools.de/Lizenzvereinbarung_SignoGDT.pdf), von deren Zustimmung bei der Nutzung von SignoGDT ausgegangen wird.
 
-[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
+<br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
