@@ -10,4 +10,5 @@ Bei den Release-Versionen handelt es sich um im jeweiligen Betriebssystem ausfü
 
 **Lizenzvereinbarung (EULA):** Vor der Anforderung eines Lizenzschlüssels lesen Sie bitte die [Endnutzer-Lizenzvereinbarung](https://gdttools.de/Lizenzvereinbarung_SignoGDT.pdf), von deren Zustimmung bei der Nutzung von SignoGDT ausgegangen wird.
 
-<br />[Dr. med. Fabian Treusch](https://www.arztpraxistreusch.de)
+## Hinweis für IT-Betreuungsfirmen
+Für Test- und Präsentationszwecke kann eine Pseudolizenz verwendet werden. SignoGDT ist damit voll funktionsfähig mit der Einschränkung, dass nur eine PatientInnen-ID (z. B. eines Testpatienten) verwendet werden kann. Diese ID muss als Programmstartargument im Format _patidxxxx_ übergeben werden, wobei _xxxx_ der ID entspricht.
