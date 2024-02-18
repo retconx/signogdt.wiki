@@ -1,6 +1,6 @@
 # signoSign/2
 ## Programmpfad (signosign.exe)
-Hier wird der Pfad zur Datei signosign.exe ausgewählt (standardmäßig im Verzeichnis C:\Program Files\signotec\signoSign2).
+Hier wird der Pfad zur Datei signosign.exe ausgewählt (standardmäßig unter Windows im Verzeichnis C:\Program Files\signotec\signoSign2).
 
 ## Archivverzeichnis
 Hier wird das in signoSign/2 eingestellte Archivverzeichnis ausgewählt (muss exakt übereinstimmen).
