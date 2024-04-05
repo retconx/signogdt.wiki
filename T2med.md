@@ -13,4 +13,4 @@ Im Feld "Parameter" bei der Geräteanbindung muss "auswahl" eingetragen werden.
 
 **Wichtiger Hinweis für MacOS-NutzerInnen:** Läuft der T2med-Client auf einem Apple-PC, muss bei der Geräteanbindung als Programm /usr/bin/open eingetragen werden. Der Pfad zum eigentlichen Programm, in diesem Fall also zu SignoGDT.app, wird als Parameter gefolgt von der Dokumenttyp-Bezeichnung eingetragen:
 
-![Bildschirmfoto 2024-02-05 um 14 27 22](https://github.com/retconx/signogdt/assets/97043467/cdd24549-c11a-44db-8420-41c7e61ae669)
+![Bildschirmfoto 2024-04-05 um 14 19 33](https://github.com/retconx/signogdt/assets/97043467/af9cb7b8-024d-4851-a0ad-271bf35242b6)
