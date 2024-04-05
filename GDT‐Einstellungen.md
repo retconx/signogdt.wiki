@@ -11,4 +11,4 @@ Auswahl aus den drei in der GDT-Definition zur Verfügung stehenden Zeichensatzc
 <br /><br/>**Wichtiger Hinweis:** Damit Änderungen der GDT-Einstellungen zuverlässig wirksam werden, sollte SignoGDT anschließend beendet und neu gestartet werden. Ein entsprechendes Dialogfeld wird gegebenenfalls angezeigt.
 
 # Beispiel
-![einstellungenGdt](https://github.com/retconx/signogdt/assets/97043467/3ce567db-6bcb-4ea9-b39f-b38cd3f072d2)
+![einstellungenGdt](https://github.com/retconx/signogdt/assets/97043467/fde2923c-54c1-4d55-afe0-4e51d636445b)
