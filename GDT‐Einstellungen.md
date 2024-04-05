@@ -1,5 +1,5 @@
 # GDT-IDs
-Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Hierdurch wird eine Unterscheidung mehrerer Dokumenttypen möglich. Für SignoGDT ist die ID SIGNOxxx voreingestellt, wobei "xxx" für jeden Dokumenttyp automatisch durch eine dreistellige Zahl ersetzt wird. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems (PVS) eingetragen werden.
+Aus acht Zeichen bestehende ID, die unter den in der Praxis verwendeten GDT-Geräten eindeutig sein sollte. Hierdurch wird eine Unterscheidung mehrerer Dokumenttypen möglich. Für SignoGDT ist die ID SIGNOGDT voreingestellt. Die Praxis-EDV-ID muss entsprechend den GDT-Einstellungen des Praxisverwaltungssystems (PVS) eingetragen werden.
 # Austauschverzeichnis
 Hier wird das Verzeichnis für den Austausch der GDT-Dateien ausgewählt. Soll die vom PVS erzeugte GDT-Datei nach Import in SignoGDT gelöscht werden, kann ein Häkchen bei _Importdatei nach dem Import löschen_ gesetzt werden.
 <br />**Wichtiger Hinweis:** Das Austauschverzeichnis muss sich vom Programmverzeichnis unterscheiden und darf sich nicht innerhalb des Programmverzeichnisses befinden.
