@@ -16,6 +16,6 @@ Wird SignoGDT das Startargument "auswahl" übergeben (getrennt durch ein Leerzei
 
 ![dokumenttypauswahl](https://github.com/retconx/signogdt/assets/97043467/4dadf583-699d-4143-8c18-1adfa880160c)
 
-Anschließend wird eine der Konfiguration entsprechende SML-Datei erzeugt, die wiederum signoSign/2 als Startargument übergeben wird. Wurde das geladene Dokument auf dem Unterschriftenpad unterzeichnet und im Archivverzeichnis gespeichert, überträgt SignoGDT dieses per GDT an das PVS. Auf der folgenden Abbildung ist die Funktionsweise schematisch dargestellt.
+Anschließend erzeugt SignoGDT eine der Konfiguration entsprechende SML-Datei, die wiederum signoSign/2 als Startargument übergeben wird. Wurde das geladene Dokument auf dem Unterschriftenpad unterzeichnet und im Archivverzeichnis gespeichert, überträgt SignoGDT dieses per GDT an das PVS. Auf der folgenden Abbildung ist die Funktionsweise schematisch dargestellt.
 
 ![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/7cc244a0-b8fa-4f87-a633-0cc1b672ec93)
