@@ -9,7 +9,7 @@ Die im PDF-Format vorliegenden zu unterzeichnenden Dokumente werden in signoSign
 Sind alle Dokumenttyp-Konfigurationen angelegt, werden diese durch Klick auf den Ok-Button gespeichert und SignoGDT beendet. Die Konfigurationen werden in der Datei "dokumenttypen.xml" im Verzeichnis  "%localappdata%\signogdt" (Windows) bzw. "/Users/&#x003c;username&#x003e;/.config/signogdt" (MacOS/Linux) gespeichert.
 
 ## Beispiel
-![hauptfenster](https://github.com/retconx/signogdt/assets/97043467/29d00c1f-919f-43b5-a784-e6f2b3773212)
+![hauptfenster](https://github.com/retconx/signogdt/assets/97043467/99863e61-c728-42a9-ad8b-effd5db3d26e)
 
 # 2. Schnittstelle zwischen PVS und Unterschriftenpad
 Wird SignoGDT ein Startargument übergeben (getrennt durch ein Leerzeichen nach der Programmdatei), wird nicht das oben beschriebene Hauptfenster geöffnet, sondern überprüft, ob das Startargument einem der konfigurierten Dokumenttyp-Bezeichnungen entspricht, wobei auf korrekte Groß-/ Kleinschreibung geachtet werden muss (z. B. "signogdt.exe EinwilligungCarotisIgel"). Falls dem so ist, wird eine der Konfiguration entsprechende SML-Datei erzeugt. Anschließend wird diese wiederum signoSign/2 als Startargument übergeben. Wurde das geladene Dokument auf dem Unterschriftenpad unterzeichnet und im Archivverzeichnis gespeichert, überträgt SignoGDT dieses per GDT an das PVS. Auf der folgenden Abbildung ist die Funktionsweise schematisch dargestellt.
