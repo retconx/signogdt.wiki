@@ -1,3 +1,6 @@
+**Wichtiger Hinweis:**
+* SignoGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
+
 # 1. Release-Download:
 ## Windows
 https://github.com/retconx/signogdt/releases/download/v1.2.1/SignoGDT.zip
