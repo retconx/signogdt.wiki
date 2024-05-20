@@ -15,5 +15,13 @@ Zur Absicherung eines eventuellen Verlusts des unterzeichneten Dokuments aufgrun
 # SML-Datei nach Einlesen löschen
 Durch Setzen dieses Häkchens wird die an signoSign/2 übergebene SML-Datei anschließend gelöscht.
 
+# Update
+
+## Updater-Pfad
+Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
+
+## Automatisch auf Update prüfen
+Ist dieses Häkchen gesetzt, prüft GeriGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
+
 # Beispiel
-![einstellungenAllgemein](https://github.com/retconx/signogdt/assets/97043467/fa433f47-4675-4e58-8497-0ac92ca9e662)
+![einstellungenAllgemein](https://github.com/retconx/signogdt/assets/97043467/235ce4f8-3046-41af-ab27-b5cb7d781562)
