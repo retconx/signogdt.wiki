@@ -1,4 +1,4 @@
-Bei jedem Start prüft SignoGDT, ob auf Github eine neuere Version verfügbar ist und weist gegebenenfalls darauf hin.
+Ist die Option _Automatisch auf Update prüfen_ im Menü _Hilfe_ aktiviert, prüft SignoGDT bei jedem Start, ob auf Github eine neuere Version verfügbar ist und weist gegebenenfalls darauf hin.
 # Durchführung eines Updates unter Windows
 1. Download der aktuellen entsprechenden [zip-Datei](https://github.com/retconx/signogdt/releases)
 2. Entpacken der zip-Datei in das bereits bestehende Programmverzeichnis mit anschließender Bestätigung der Frage nach Ersetzen/Überschreiben
