@@ -12,7 +12,7 @@ Hier wird der in signoSign/2 eingestellte Archivierungsname eingetragen (muss ex
 ## Backup-Verzeichnis
 Zur Absicherung eines eventuellen Verlusts des unterzeichneten Dokuments aufgrund fehlerhafter Archivierung durch signoSign/2 oder fehlerhafter Übertragung ins Praxisverwaltungssystem speichert SignoGDT eine Kopie des Dokuments als Backup in das hier ausgewählte Verzeichnis.
 
-# SML-Datei nach Einlesen löschen
+## SML-Datei nach Einlesen löschen
 Durch Setzen dieses Häkchens wird die an signoSign/2 übergebene SML-Datei anschließend gelöscht.
 
 # Update
