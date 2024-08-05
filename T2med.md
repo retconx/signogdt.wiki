@@ -1,7 +1,8 @@
 Über "Externe Aufträge" in der blauen Leiste links, dann "Geräteverwaltung" in der braunen Leiste rechts (Administratorrechte erforderlich) gelangen Sie in die Geräteverwaltung. Legen Sie über "Neu" in der braunen Leiste rechts ein neues Gerät an und konfigurieren Sie dieses wie folgt:
 
 **Wichtig:**
-Im Feld "Parameter" bei der Geräteanbindung muss "auswahl" eingetragen werden.
+Im Feld "Parameter" unter "Geräteanbindung" muss "auswahl" eingetragen werden.
+<br /> Alternativ kann bei häufig verwendeten Dokumenten der Name des Dokumenttyps im Feld "Parameter" eingetragen werden. Dadurch öffnet sich direkt das entsprechende Dokument, ohne dass dieses im Auswahlfenster ausgewählt werden muss. Im Feld "Anzeigename" unter "Gerät und Messung" sollte der Dokumenttyp-Name eingetragen werden.
 
 ![t2med1](https://github.com/retconx/signogdt/assets/97043467/8a00696c-2b18-46ba-9456-a417fe83edb8)
 
