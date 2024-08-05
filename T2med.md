@@ -2,7 +2,7 @@
 
 **Wichtig:**
 Im Feld "Parameter" unter "Geräteanbindung" muss "auswahl" eingetragen werden.
-<br /> Alternativ kann bei häufig verwendeten Dokumenten der Name des Dokumenttyps im Feld "Parameter" eingetragen werden. Dadurch öffnet sich direkt das entsprechende Dokument, ohne dass dieses im Auswahlfenster ausgewählt werden muss. Im Feld "Anzeigename" unter "Gerät und Messung" sollte der Dokumenttyp-Name eingetragen werden.
+<br /> Alternativ kann bei häufig verwendeten Dokumenten der Name des Dokumenttyps im Feld "Parameter" eingetragen werden. Dadurch öffnet sich direkt das entsprechende Dokument, ohne dass dieses im Auswahlfenster ausgewählt werden muss. Im Feld "Anzeigename" unter "Gerät und Messung" sollte der Dokumenttyp-Name eingetragen werden (z. B. signoSign Impfaufklärung).
 
 ![t2med1](https://github.com/retconx/signogdt/assets/97043467/8a00696c-2b18-46ba-9456-a417fe83edb8)
 
