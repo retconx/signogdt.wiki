@@ -15,7 +15,7 @@ Zur Absicherung eines eventuellen Verlusts des unterzeichneten Dokuments aufgrun
 ## SML-Datei nach Einlesen löschen
 Durch Setzen dieses Häkchens wird die an signoSign/2 übergebene SML-Datei anschließend gelöscht.
 
-# Update
+# Updates
 
 ## Updater-Pfad
 Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters eingetragen werden: gdttoolsupdater.exe (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux). Nähere Informationen hierzu finden Sie im [GDT-Tools Updater Wiki](https://github.com/retconx/gdttoolsupdater/wiki).
