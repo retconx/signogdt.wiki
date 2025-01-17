@@ -7,7 +7,9 @@ https://github.com/retconx/signogdt/releases/download/v1.4.0SignoGDT.zip
 ## MacOS
 https://github.com/retconx/signogdt/releases/download/v1.4.0/SignoGDT.app.zip
 ## Linux
-https://github.com/retconx/signogdt/releases/download/v1.4.0/SignoGDT.tar.xz
+https://github.com/retconx/signogdt/releases/download/v1.4.0/SignoGDT_ARM64.tar.gz
+
+https://github.com/retconx/signogdt/releases/download/v1.4.0/SignoGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
@@ -19,7 +21,9 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann SignoGDT als ausführbare Datei "signogdt" gestartet werden.
+1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
+2. Je nach Prozessorarchitektur SignoGDT_ARM64.tar.gz bzw. SignoGDT_x86_64.tar.gz herunterladen und in einem beliebigen Verzeichnis entpacken.
+3. Der entpackte Ordner enthält die ausführbare Datei signogdt.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
