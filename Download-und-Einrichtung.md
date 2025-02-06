@@ -3,7 +3,7 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/signogdt/releases/download/v1.4.0SignoGDT.zip
+https://github.com/retconx/signogdt/releases/download/v1.4.0/SignoGDT.zip
 ## MacOS
 https://github.com/retconx/signogdt/releases/download/v1.4.0/SignoGDT.app.zip
 ## Linux
