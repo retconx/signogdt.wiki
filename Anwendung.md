@@ -9,7 +9,7 @@ Die im PDF-Format vorliegenden zu unterzeichnenden Dokumente werden in signoSign
 Sind alle Dokumenttyp-Konfigurationen angelegt, werden diese durch Klick auf den Ok-Button gespeichert und SignoGDT beendet. Die Konfigurationen werden in der Datei "dokumenttypen.xml" im Verzeichnis  "%localappdata%\signogdt" (Windows) bzw. "/Users/&#x003c;username&#x003e;/.config/signogdt" (MacOS/Linux) gespeichert.
 
 ## Beispiel
-<img alt="hauptfenster" src="https://github.com/user-attachments/assets/464fa86b-c820-4b63-b2f7-7d6ad4f7d9d1" />
+<img alt="hauptfenster" src="https://github.com/user-attachments/assets/e17c5408-d625-4fa1-8a92-59ef2691d3bb" />
 
 # 2. Schnittstelle zwischen PVS und Unterschriftenpad
 Wird SignoGDT das Startargument "auswahl" übergeben (getrennt durch ein Leerzeichen nach der Programmdatei), wird nicht das oben beschriebene Hauptfenster, sondern ein Dokumenttyp-Auswahlfenster geöffnet. In diesem werden die konfigurierten Dokumenttypen nach Kategorien sortiert zur Auswahl angeboten.
