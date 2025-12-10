@@ -8,7 +8,7 @@ SignoGDT dient als Schnittstelle zwischen PVS und Unterschriftenpad, womit das m
 
 _Beispiel-Video mit T2med_:
 
-https://github.com/retconx/signogdt/assets/97043467/73d1eaf6-2e4d-4a24-8bd5-522912b2d4d9
+[Beispielvideo auf YouTube](https://youtu.be/4OPB9HjDQJw?si=NVnWOQvpjo2tzdfO)
 
 <br />_Funktionsweise am Beispiel signoSign/2 (signotec)_:
 
