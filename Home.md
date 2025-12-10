@@ -6,7 +6,7 @@ SignoGDT dient als Schnittstelle zwischen PVS und Unterschriftenpad, womit das m
 **Wichtiger Hinweis:**
 * SignoGDT läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
 
-<a href="https://youtu.be/4OPB9HjDQJw?si=NVnWOQvpjo2tzdfO">Beispielvideo auf YouTube</a>
+<a href="https://youtu.be/4OPB9HjDQJw?si=NVnWOQvpjo2tzdfO" target="_blank">Beispielvideo auf YouTube</a>
 
 <br />_Funktionsweise am Beispiel signoSign/2 (signotec)_:
 
