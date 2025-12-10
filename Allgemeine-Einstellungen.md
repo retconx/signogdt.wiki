@@ -8,6 +8,9 @@ Hier wird das in signoSign/2 eingestellte Archivverzeichnis ausgewählt (muss ex
 ## Archivierungsname
 Hier wird der in signoSign/2 eingestellte Archivierungsname eingetragen (muss exakt übereinstimmen). Die Dateiendung ".pdf" kann weggelassen werden.
 
+## Dokumenttyp-Kategorien
+Hier besteht die Möglichkeit, individuelle Dokumenttyp-Kategorien anzulegen bzw. wieder zu entfernen. Bei der Neuanlage bzw. Bearbeiteung von Dokumenttypen stehen diese zur dann Auswahl. Standardmäßig werden neu angelegte Dokumenttypen der Kategorie "Standard" zugeordnet. Entsprechend kann diese nicht entfernt werden.
+
 # SignoGDT
 ## Backup-Verzeichnis
 Zur Absicherung eines eventuellen Verlusts des unterzeichneten Dokuments aufgrund fehlerhafter Archivierung durch signoSign/2 oder fehlerhafter Übertragung ins Praxisverwaltungssystem speichert SignoGDT eine Kopie des Dokuments als Backup in das hier ausgewählte Verzeichnis.
@@ -24,4 +27,5 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 Ist dieses Häkchen gesetzt, prüft SignoGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
 
 # Beispiel
-![einstellungenAllgemein](https://github.com/user-attachments/assets/343cf89f-fe0d-4642-952f-722caf08d5f8)
+<img width="502" height="658" alt="einstellungenAllgemein" src="https://github.com/user-attachments/assets/2fe01497-3e47-4f43-b47b-42337a29c338" />
+
