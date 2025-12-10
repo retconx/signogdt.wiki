@@ -8,9 +8,8 @@ SignoGDT dient als Schnittstelle zwischen PVS und Unterschriftenpad, womit das m
 
 [Beispielvideo auf YouTube](https://youtu.be/4OPB9HjDQJw?si=NVnWOQvpjo2tzdfO)
 
-<br />_Screenshot:_
+_Screenshot:_
 <img width="1066" height="483" alt="hauptfenster" src="https://github.com/user-attachments/assets/31bd7212-f02a-4793-a3bd-11b67cdde386" />
-
 
 <br />_Funktionsweise am Beispiel signoSign/2 (signotec)_:
 
