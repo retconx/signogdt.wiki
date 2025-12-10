@@ -12,9 +12,10 @@ Sind alle Dokumenttyp-Konfigurationen angelegt, werden diese durch Klick auf den
 <img width="1066" height="483" alt="hauptfenster" src="https://github.com/user-attachments/assets/464fa86b-c820-4b63-b2f7-7d6ad4f7d9d1" />
 
 # 2. Schnittstelle zwischen PVS und Unterschriftenpad
-Wird SignoGDT das Startargument "auswahl" übergeben (getrennt durch ein Leerzeichen nach der Programmdatei), wird nicht das oben beschriebene Hauptfenster, sondern ein Dokumenttyp-Auswahlfenster geöffnet. In diesem werden die konfigurierten Dokumenttypen in einer Combobox zur Auswahl angeboten.
+Wird SignoGDT das Startargument "auswahl" übergeben (getrennt durch ein Leerzeichen nach der Programmdatei), wird nicht das oben beschriebene Hauptfenster, sondern ein Dokumenttyp-Auswahlfenster geöffnet. In diesem werden die konfigurierten Dokumenttypen nach Kategorien sortiert zur Auswahl angeboten.
 
-<img src="https://github.com/retconx/signogdt/assets/97043467/36bce713-6a43-4f63-bc0d-96066398662c" width="50%" />
+<img width="1333" height="306" alt="dokumenttypauswahl" src="https://github.com/user-attachments/assets/49f58647-bc4a-4b6f-89c6-2e895cd951be" />
+
 
 
 Anschließend erzeugt SignoGDT eine der Konfiguration entsprechende SML-Datei, die wiederum signoSign/2 als Startargument übergeben wird. Wurde das geladene Dokument auf dem Unterschriftenpad unterzeichnet und im Archivverzeichnis gespeichert, überträgt SignoGDT dieses per GDT an das PVS. Auf der folgenden Abbildung ist die Funktionsweise schematisch dargestellt.
