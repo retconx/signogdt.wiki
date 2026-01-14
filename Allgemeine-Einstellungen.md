@@ -27,5 +27,6 @@ Hier kann der Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters einge
 Ist dieses Häkchen gesetzt, prüft SignoGDT bei jedem Programmstart, ob eine neuere Version auf GitHub zur Verfügung steht und weist gegebenenfalls darauf hin.
 
 # Beispiel
-<img width="502" height="658" alt="einstellungenAllgemein" src="https://github.com/user-attachments/assets/2fe01497-3e47-4f43-b47b-42337a29c338" />
+<img width="1004" height="1370" alt="einstellungenAllgemein" src="https://github.com/user-attachments/assets/65f099c6-ef09-4082-9f5e-6043d4ea6464" />
+
 
