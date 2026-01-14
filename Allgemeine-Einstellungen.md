@@ -15,6 +15,9 @@ Hier besteht die Möglichkeit, individuelle Dokumenttyp-Kategorien anzulegen bzw
 ## Backup-Verzeichnis
 Zur Absicherung eines eventuellen Verlusts des unterzeichneten Dokuments aufgrund fehlerhafter Archivierung durch signoSign/2 oder fehlerhafter Übertragung ins Praxisverwaltungssystem speichert SignoGDT eine Kopie des Dokuments als Backup in das hier ausgewählte Verzeichnis.
 
+## Backup-Dateien löschen
+Durch Setzen dieses Häkchens werden bei jedem Programmstart Backup-Dateien gelöscht, die älter sind als die angegebene Anzahl an Tagen, so dass das Archiv-Backupverzeichnis bereinigt bleibt.
+
 ## SML-Datei nach Einlesen löschen
 Durch Setzen dieses Häkchens wird die an signoSign/2 übergebene SML-Datei anschließend gelöscht.
 
