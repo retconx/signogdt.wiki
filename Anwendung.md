@@ -19,5 +19,6 @@ Wird SignoGDT das Startargument "auswahl" übergeben (getrennt durch ein Leerzei
 
 
 Anschließend erzeugt SignoGDT eine der Konfiguration entsprechende SML-Datei, die wiederum signoSign/2 als Startargument übergeben wird. Wurde das geladene Dokument auf dem Unterschriftenpad unterzeichnet und im Archivverzeichnis gespeichert, überträgt SignoGDT dieses per GDT an das PVS. Auf der folgenden Abbildung ist die Funktionsweise schematisch dargestellt.
+<br />**Wichtiger Hinweis:**In signoSign/2 muss sich Name des jeweiligen Dokumententyps in der folgenden Form aus der in SignoGDT vergebenen Kategorie-/Name-Kombination zusammensetzen: [Kategorie]_[Name]. Beispiel: Wird in SignoGDT ein Dokumententyp der Kategorie _Datenschutz_ mit dem Namen _Einwilligung_ definiert, muss der Dokumententyp-Name in signoSign/2 _Datenschutz_Einwilligung_ lauten.
 
 ![Funktionsweise](https://github.com/retconx/signogdt/assets/97043467/7cc244a0-b8fa-4f87-a633-0cc1b672ec93)
