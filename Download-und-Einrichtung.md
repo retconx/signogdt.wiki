@@ -3,13 +3,13 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/signogdt/releases/download/v1.6.2/SignoGDT.zip
+https://github.com/retconx/signogdt/releases/download/v1.6.3/SignoGDT.zip
 ## MacOS
-https://github.com/retconx/signogdt/releases/download/v1.6.2/SignoGDT.app.zip
+https://github.com/retconx/signogdt/releases/download/v1.6.3/SignoGDT.app.zip
 ## Linux
-https://github.com/retconx/signogdt/releases/download/v1.6.2/SignoGDT_ARM64.tar.gz
+https://github.com/retconx/signogdt/releases/download/v1.6.3/SignoGDT_ARM64.tar.gz
 
-https://github.com/retconx/signogdt/releases/download/v1.6.2/SignoGDT_x86_64.tar.gz
+https://github.com/retconx/signogdt/releases/download/v1.6.3/SignoGDT_x86_64.tar.gz
 
 # 2. zip-Dateien entpacken
 ## Windows
